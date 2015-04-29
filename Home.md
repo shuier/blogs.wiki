@@ -5,7 +5,7 @@
   - [工作内容](https://github.com/shuier/blogs/wiki/工作内容)
   - [开发过程](https://github.com/shuier/blogs/wiki/开发过程)
   - [武器装备](https://github.com/shuier/blogs/wiki/武器装备)
-  - [前端新人培养](https://github.com/shuier/blogs/wiki/新人培养)
+  - [新人培养](https://github.com/shuier/blogs/wiki/新人培养)
 * 进阶修养
   - 性能优化
 * 技术学习
