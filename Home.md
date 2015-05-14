@@ -1,5 +1,6 @@
 # 个人博客
 > 记录我在大公司前端工作的经验，以及我的学习。虽然现在目前暂时不从事前端工作，但是我对它的热情得到了新生。
+[markdown语法](http://daringfireball.net/projects/markdown/syntax)
 ## 目录
 * 前端工程
   - [工作内容](https://github.com/shuier/blogs/wiki/工作内容)
