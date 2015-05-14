@@ -7,8 +7,8 @@
     1. Tools -> Build System -> New Build System
     2. Here is the build config for launching chrome on my mac.
 
-    {
-        "cmd": ["open", "-a", "Google Chrome", "$file"]
-    }
+        {
+            "cmd": ["open", "-a", "Google Chrome", "$file"]
+        }
 
-Save that as Chrome.sublime-build, relaunch Sublime Text and you should see a new Chrome option in the build list. Select it, and then you should be able to launch Chrome with Cmd+B on a Mac (or whatever hotkey you have configured for build, maybe its F7 or Ctrl+B on a Windows machine)
+    Save that as Chrome.sublime-build, relaunch Sublime Text and you should see a new Chrome option in the build list. Select it, and then you should be able to launch Chrome with Cmd+B on a Mac (or whatever hotkey you have configured for build, maybe its F7 or Ctrl+B on a Windows machine)
