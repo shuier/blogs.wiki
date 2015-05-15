@@ -4,3 +4,5 @@ wait
 * [jquery 中文文档](http://www.jquery123.com/api/)
 * [jquery 学习中心](http://learn.jquery.com/),官方提供的非常棒的学习方式,学习中心不仅提供了jquery如何使用而且介绍了使用过程中要注意的地方，特别是jquery对象和原生的DOM对象之间在使用上的区别
    - 已在自己的开发目录中建立tryjquery项目，是使用jquery的项目
+   - default action of the event
+   - on off event listener, why?
