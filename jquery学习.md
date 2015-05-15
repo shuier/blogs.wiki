@@ -7,3 +7,4 @@ wait
    - default action of the event
    - on off event listener, why?内存泄漏吗？
    - 事件分类，用户事件、浏览器事件等等，具体可以参考Mozilla Developer Network has a good reference of [available DOM events](https://developer.mozilla.org/en-US/docs/Web/Events).
+   - 事件代理方法的背后是事件冒泡机制，如果注册太多事件会影响到性能和内存管理，why?可以深入研究一下
