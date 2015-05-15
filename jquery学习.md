@@ -6,4 +6,4 @@ wait
    - 已在自己的开发目录中建立tryjquery项目，是使用jquery的项目
    - default action of the event
    - on off event listener, why?内存泄漏吗？
-   - 事件分类，用户事件、浏览器事件
+   - 事件分类，用户事件、浏览器事件等等，具体可以参考Mozilla Developer Network has a good reference of [available DOM events](https://developer.mozilla.org/en-US/docs/Web/Events).
