@@ -13,7 +13,7 @@ wait
 
 In general, Ajax requests are limited to the same protocol (http or https), the same port, and the same domain as the page making the request. This limitation does not apply to scripts that are loaded via jQuery's Ajax methods.
 
-The other exception is requests targeted at a JSONP service on another domain. In the case of JSONP, the provider of the service has agreed to respond to your request with a script that can be loaded into the page using a <script> tag, thus avoiding the same-origin limitation; that script will include the data you requested, wrapped in a callback function you provide.
+The other exception is requests targeted at a JSONP service on another domain. In the case of JSONP, the provider of the service has agreed to respond to your request with a script that can be loaded into the page using a script tag, thus avoiding the same-origin limitation; that script will include the data you requested, wrapped in a callback function you provide.
 
 以下内容挑选总结自：[文档1](http://baike.baidu.com/link?url=HPXXxD-8pZBrP7rkXClo2dlD-pLKX307K6mrd8f-oayxaCc9DIBwvjeRGHu_j6DdIq_BVpIpS2jlm8EJLVOqCK)[文档2](http://www.cnblogs.com/dsky/archive/2012/04/06/2434010.html)
 
