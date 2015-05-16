@@ -11,6 +11,10 @@ wait
    - Ajax does not work across domains.For instance, a webpage loaded from example1.com is unable to make an Ajax request to example2.com as it would violate the same origin policy.As a work around, JSONP (JSON with Padding) uses <script> tags to load files containing arbitrary JavaScript content and JSON, from another domain. More recently browsers have implemented a technology called Cross-Origin Resource Sharing (CORS), that allows Ajax requests to different domains.
    - same origin policy
 
+In general, Ajax requests are limited to the same protocol (http or https), the same port, and the same domain as the page making the request. This limitation does not apply to scripts that are loaded via jQuery's Ajax methods.
+
+The other exception is requests targeted at a JSONP service on another domain. In the case of JSONP, the provider of the service has agreed to respond to your request with a script that can be loaded into the page using a <script> tag, thus avoiding the same-origin limitation; that script will include the data you requested, wrapped in a callback function you provide.
+
 以下内容挑选总结自：[文档1](http://baike.baidu.com/link?url=HPXXxD-8pZBrP7rkXClo2dlD-pLKX307K6mrd8f-oayxaCc9DIBwvjeRGHu_j6DdIq_BVpIpS2jlm8EJLVOqCK)[文档2](http://www.cnblogs.com/dsky/archive/2012/04/06/2434010.html)
 同源策略（Same origin policy）是一种约定，它是浏览器最核心也最基本的安全功能，如果缺少了同源策略，则浏览器的正常功能可能都会受到影响。
 
