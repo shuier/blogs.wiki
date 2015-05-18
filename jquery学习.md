@@ -28,3 +28,4 @@ The other exception is requests targeted at a JSONP service on another domain. I
    如果我们又想利用XMLHTTP的无刷新异步交互能力，又不愿意公然突破Javascript的安全策略，可以选择的方案就是给XMLHTTP加上严格的同源限制。
 
    - get & post, [reference](http://learn.jquery.com/ajax/key-concepts/),对于一个 web程序员要清楚地了解get和post的区别
+   - For example, say we would like to modify all cross-domain requests through a proxy.? 跨域的问题要用代理解决吗？
